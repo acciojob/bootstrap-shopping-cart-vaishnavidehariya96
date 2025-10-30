@@ -1,16 +1,115 @@
 <!DOCTYPE html>
-
-<html>
-
+<html lang="en">
 <head>
-	<link rel="stylesheet" href="styles.css">
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Bootstrap Shopping Cart</title>
+
+  <!-- Bootstrap 4.3.1 CDN -->
+  <link rel="stylesheet" href="https://stackpath.bootstrapcdn.com/bootstrap/4.3.1/css/bootstrap.min.css" />
+
+  <!-- Custom CSS -->
+  <link rel="stylesheet" href="style.css" />
 </head>
-
 <body>
-	<!-- the entire body must be written by student -->
-    <script type="text/javascript" src="./script.js">
-</script>
 
+  <!-- 🛒 Shopping Cart Layout -->
+  <div class="container mt-5 mb-5">
+    <!-- Block Heading -->
+    <div class="block-heading text-center mb-4">
+      <h2 class="text-primary">Shopping Cart</h2>
+    </div>
+
+    <div class="row">
+      <!-- 🛍️ Product Section -->
+      <div class="col-lg-8">
+        
+        <!-- Product Block 1 -->
+        <div class="product mb-4">
+          <div class="row align-items-center">
+            <div class="col-md-3">
+              <img src="https://via.placeholder.com/150" class="img-fluid" alt="Product 1">
+            </div>
+            <div class="col-md-6">
+              <h5>Wireless Headphones</h5>
+              <p class="text-muted">Noise Cancelling | Bluetooth 5.0</p>
+            </div>
+            <div class="col-md-3 text-right">
+              <h6>$89.99</h6>
+              <button class="btn btn-outline-danger btn-sm mt-2">Remove</button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Product Block 2 -->
+        <div class="product mb-4">
+          <div class="row align-items-center">
+            <div class="col-md-3">
+              <img src="https://via.placeholder.com/150" class="img-fluid" alt="Product 2">
+            </div>
+            <div class="col-md-6">
+              <h5>Smart Watch</h5>
+              <p class="text-muted">Heart Rate | Sleep Tracker</p>
+            </div>
+            <div class="col-md-3 text-right">
+              <h6>$129.00</h6>
+              <button class="btn btn-outline-danger btn-sm mt-2">Remove</button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Product Block 3 -->
+        <div class="product mb-4">
+          <div class="row align-items-center">
+            <div class="col-md-3">
+              <img src="https://via.placeholder.com/150" class="img-fluid" alt="Product 3">
+            </div>
+            <div class="col-md-6">
+              <h5>Wireless Mouse</h5>
+              <p class="text-muted">Ergonomic | Rechargeable</p>
+            </div>
+            <div class="col-md-3 text-right">
+              <h6>$49.00</h6>
+              <button class="btn btn-outline-danger btn-sm mt-2">Remove</button>
+            </div>
+          </div>
+        </div>
+
+      </div>
+
+      <!-- 💰 Summary Section -->
+      <div class="col-lg-4">
+        <div class="summary p-4">
+          <h5 class="text-primary">Summary</h5>
+          <hr />
+          <div class="d-flex justify-content-between">
+            <span>Subtotal</span>
+            <span>$267.99</span>
+          </div>
+          <div class="d-flex justify-content-between">
+            <span>Shipping</span>
+            <span>$12.00</span>
+          </div>
+          <div class="d-flex justify-content-between border-bottom pb-2">
+            <span>Discount</span>
+            <span>-$15.00</span>
+          </div>
+          <div class="d-flex justify-content-between mt-3 mb-3">
+            <strong>Total</strong>
+            <strong>$264.99</strong>
+          </div>
+          <button class="btn btn-primary btn-block">Checkout</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Bootstrap JS & Dependencies -->
+  <script src="https://code.jquery.com/jquery-3.3.1.slim.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/popper.js/1.14.7/umd/popper.min.js"></script>
+  <script src="https://stackpath.bootstrapcdn.com/bootstrap/4.3.1/js/bootstrap.min.js"></script>
+
+  <!-- Optional Custom JS -->
+  <script src="script.js"></script>
 </body>
-
 </html>

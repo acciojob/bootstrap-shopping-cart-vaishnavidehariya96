@@ -1,1 +1,57 @@
-/*  your css code here. If applicable */
+body {
+  background-color: #f8f9fa;
+  font-family: "Poppins", Arial, sans-serif;
+}
+
+/* Heading Styling */
+.block-heading h2 {
+  color: #3b99e0;
+  font-weight: 600;
+}
+
+/* Product Card */
+.product {
+  background: #fff;
+  padding: 15px;
+  border-radius: 8px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.05);
+}
+
+/* Product Image */
+.product img {
+  border-radius: 6px;
+}
+
+/* Summary Section */
+.summary {
+  background-color: #f7fbff;
+  border-top: 3px solid #5ea4f3;
+  border-radius: 8px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.05);
+}
+
+/* Summary Title */
+.summary h5 {
+  color: #3b99e0;
+  font-weight: 600;
+}
+
+/* Checkout Button */
+.summary .btn {
+  background-color: #3b99e0;
+  border: none;
+  border-radius: 6px;
+  font-weight: 500;
+  transition: all 0.3s ease;
+}
+
+.summary .btn:hover {
+  background-color: #3388c9;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .summary {
+    margin-top: 20px;
+  }
+}
